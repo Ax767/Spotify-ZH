@@ -1,0 +1,6 @@
+#!name=Spotify 中文双语歌词（实验版）
+#!desc=直接合并中文与原文，不依赖原生翻译菜单。GitHub 远程脚本。Google 翻译。
+[Script]
+http-response ^https:\/\/(?:spclient\.wg\.spotify\.com|[a-z0-9-]+-spclient\.spotify\.com)(?::443)?\/color-lyrics\/v2\/track\/ script-path=https://raw.githubusercontent.com/Ax767/Spotify-ZH/main/Spotify-ZH.js, requires-body=true, binary-body-mode=true, timeout=40, tag=Spotify-ZH
+[MitM]
+hostname = spclient.wg.spotify.com, *-spclient.spotify.com
